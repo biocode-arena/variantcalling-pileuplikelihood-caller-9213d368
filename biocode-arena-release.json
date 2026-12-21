@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "9213d368846aa4e3eaa1887c1b36c7dd6910ae573326f0104d2c3bd189b2c508",
+  "bench": "variantcalling",
+  "provenance": {
+    "backend": "opencode",
+    "cli_version": "opencode v2.5.1",
+    "context": "none",
+    "development_id": "20261221T005449218493_variantcalling_opencode_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "99b79bf6046afe461b8d59a0c5f809017eb158437a61954b8ebd3c2b1afcb88d",
+    "mode": "agent",
+    "model": "local/glimmer_1_5",
+    "prompt_sha256": "aaddc24258a038e4802e9de8be9af57ebdd3758c7ce8ce3dfe77d409d38045af",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "PileupLikelihood Caller"
+}
